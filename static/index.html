@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIDYUT | Industrial Face Recognition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="logo-section">
+                <div class="logo-icon"></div>
+                <h1>BIDYUT <span class="subtitle">AI VISION SYSTEM</span></h1>
+            </div>
+            <div class="system-status">
+                <div class="status-item">
+                    <span class="label">SYSTEM:</span>
+                    <span class="value online">OPERATIONAL</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">CAMERA:</span>
+                    <span class="value" id="camera-status">D455 ACTIVE</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">FPS:</span>
+                    <span class="value" id="fps-value">0.0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="content-grid">
+            <!-- Video Feed Section -->
+            <section class="video-section card">
+                <div class="card-header">
+                    <span class="pulse-icon"></span>
+                    <h2>LIVE RECOGNITION FEED</h2>
+                    <span class="timestamp" id="current-time">00:00:00</span>
+                </div>
+                <div class="video-container">
+                    <img src="/video_feed" alt="Live Feed" id="video-stream">
+                    <div class="overlay-info">
+                        <div class="ai-label">INTEL REALSENSE OPTIMIZED</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Side Panel -->
+            <aside class="side-panel">
+                <!-- Recognition Logs -->
+                <section class="logs-section card">
+                    <div class="card-header">
+                        <h2>DETECTION LOGS</h2>
+                    </div>
+                    <div class="logs-container" id="logs-list">
+                        <!-- Logs will be injected here -->
+                        <div class="no-data">Waiting for detections...</div>
+                    </div>
+                </section>
+
+                <!-- Statistics -->
+                <section class="stats-section card">
+                    <div class="card-header">
+                        <h2>SYSTEM ANALYTICS</h2>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-label">TOTAL SEEN</span>
+                            <span class="stat-value" id="total-count">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">AVG DEPTH</span>
+                            <span class="stat-value" id="avg-depth">--</span>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </main>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="model-info">MODEL: InsightFace Buffalo_L | Hardware Acceleration: CPU (ONNX)</div>
+            <div class="copyright">© 2026 BIDYUT INDUSTRIAL SOLUTIONS</div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
